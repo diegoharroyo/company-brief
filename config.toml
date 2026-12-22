@@ -1,0 +1,13 @@
+provider = "openai"              # "openai" (any OpenAI-compatible API) or "anthropic"
+model = "gemini-3.1-flash-lite"      # e.g. "gpt-4.1-mini", or "claude-haiku-5-5" with provider = "anthropic"
+base_url = "https://generativelanguage.googleapis.com/v1beta/openai/"   # "" for OpenAI itself
+api_key_env = "GEMINI_API_KEY"   # env var that holds the key: OPENAI_API_KEY, ANTHROPIC_API_KEY...
+temperature = 0                  # OpenAI-compatible only, for repeatable runs; delete for models that reject it
+price_per_mtok = [0.25, 1.50]    # US$ per million input / output tokens, only for the cost log
+concurrency = 4                  # companies researched at once
+timeout_s = 20
+retries = 3                      # per page fetch and per API call, with growing waits
+min_words = 150                  # less readable text than this over plain HTTP -> try a headless browser
+max_sentences_per_page = 150
+min_support = 0.6               # share of a fact's content words that must appear in the sentences it cites
+max_sources = 10                # sentences one fact may cite

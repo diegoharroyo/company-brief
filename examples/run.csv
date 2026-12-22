@@ -1,0 +1,31 @@
+company,website,status,error,home_via,about_url,about_via,sells,sells_to,facts,dropped,drop_reasons,tokens_in,tokens_out,cost_usd,seconds
+Plum,plumgoodness.com,ok,,http,https://plumgoodness.com/pages/about-us,http,1,1,4,1,too few of its words in the cited text,2384,275,0.001009,3.3
+Sleepy Owl,sleepyowl.co,ok,,http,https://sleepyowl.co/pages/about-us,http,1,1,5,0,,2154,174,0.000799,3.9
+Huel,huel.com,ok,,http,,,1,0,4,0,,788,252,0.000575,6.3
+Rothy's,rothys.com,ok,,http,https://rothys.com/en-ar/pages/about,http,0,0,1,1,too few of its words in the cited text,1422,89,0.000489,6.4
+Lenskart,lenskart.com,ok,,browser,,,1,0,1,0,,718,68,0.000282,14.3
+Licious,licious.in,ok,,browser,https://www.licious.in/about-us,browser,1,0,3,0,,1159,179,0.000558,25.0
+Brooklinen,brooklinen.com,ok,,browser,https://www.brooklinen.com/pages/about,http,1,0,3,0,,1195,161,0.000540,12.0
+Allbirds,allbirds.com,ok,,http,https://www.allbirds.com/pages/our-story,http,1,0,4,0,,1160,217,0.000616,13.0
+The Whole Truth,thewholetruthfoods.com,ok,,http,https://thewholetruthfoods.com/pages/our-story,http,1,0,2,0,,1303,91,0.000462,5.9
+Bewakoof,bewakoof.com,failed,"RuntimeError: no readable text at https://bewakoof.com (HTTP 403; browser: HTTP 403, 6 words)",,,,0,0,0,0,,0,0,0.000000,0.7
+The Man Company,themancompany.com,ok,,http,https://www.themancompany.com/pages/our-story,http,1,1,2,0,,1041,138,0.000467,12.0
+Ruggable,ruggable.com,ok,,browser,https://ruggable.com/pages/about,http,1,0,2,0,,1204,126,0.000490,10.1
+Ridge,ridge.com,ok,,http,https://ridge.com/pages/about,http,3,0,5,0,,1450,181,0.000634,13.5
+Away,awaytravel.com,ok,,http,,,1,0,4,0,,916,202,0.000532,6.4
+Minimalist,beminimalist.co,ok,,http,https://beminimalist.co/pages/about,http,1,1,4,0,,1714,166,0.000678,3.4
+Snitch,snitch.com,ok,,browser,https://www.snitch.com/about-us,http,1,1,4,0,,2763,285,0.001118,13.0
+The Souled Store,thesouledstore.com,ok,,http,https://www.thesouledstore.com/about-us,http,2,1,3,1,too few of its words in the cited text,1968,215,0.000815,12.5
+Mamaearth,mamaearth.in,ok,,http,https://mamaearth.in/pages/our-story,http,0,1,2,1,a list item with none of its words in the cited text,5273,147,0.001539,2.5
+Gymshark,gymshark.com,ok,,browser,https://www.gymshark.com/pages/about-us,http,0,1,3,2,a list item with none of its words in the cited text; number not in the cited text,2738,365,0.001232,21.7
+Olipop,drinkolipop.com,ok,,http,https://drinkolipop.com/pages/our-story,http,1,0,3,0,,1186,163,0.000541,2.9
+Warby Parker,warbyparker.com,ok,,http,https://www.warbyparker.com/history,"failed: no readable text at https://www.warbyparker.com/history (HTTP 403; browser: HTTP 403, 0 words)",1,0,1,0,,622,63,0.000250,4.6
+Glossier,glossier.com,ok,,http,https://www.glossier.com/pages/about,http,1,0,2,0,,1069,64,0.000363,3.5
+Mejuri,mejuri.com,ok,,browser,https://mejuri.com/world/en/company/about-us,http,1,0,4,0,,1366,176,0.000606,13.7
+Bombay Shaving Company,bombayshavingcompany.com,ok,,http,https://www.bombayshavingcompany.com/pages/about-us,http,1,1,4,0,,3886,196,0.001265,4.1
+Bombas,bombas.com,ok,,http,https://bombas.com/pages/about-us,http,1,0,4,0,,1749,156,0.000671,81.5
+Wakefit,wakefit.co,failed,"RuntimeError: https://wakefit.co answered with a 'page not found' page (HTTP 200, via browser)",,,,0,0,0,0,,0,0,0.000000,6.1
+boAt,boat-lifestyle.com,ok,,http,https://www.boat-lifestyle.com/pages/who-are-we,http,1,1,4,0,,1395,259,0.000737,24.4
+Everlane,everlane.com,ok,,http,https://www.everlane.com/pages/about,http,1,0,4,0,,1302,191,0.000612,2.7
+SUGAR Cosmetics,sugarcosmetics.com,ok,,http,https://www.sugarcosmetics.com/pages/about-us,http,1,1,3,0,,1230,146,0.000526,12.5
+Liquid Death,liquiddeath.com,ok,,http,https://liquiddeath.com/en-ar/pages/manifesto,http,1,0,3,0,,989,193,0.000537,11.9
